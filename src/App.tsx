@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 import swal from 'sweetalert';
 
 const apiToken =
-  'BQBewu5upiqpbJyov-q7eUh3MuG-nHsDPYMpUnT0DlZyuKzbTjiv4wA-3rufncOfCsBzXfmycogGIdRz-Yx0XGUPCVwBtqd_5yqWjoVFModkWruot---h2AFIADauL8mD9Kk0vIID7cJADPJ-3tpOEu0JG5FD3u8x95_M0kC4eMhIhbjTCOXt5mY99XfMxpXnbU-5EqpM5E5iqHVYesnxDUJE7uxyi6JkiaNtecPf55jNBJ1j9wGsnSjVGzSnbzk7uwjeMWapgzi8LQzffFo5NHdS4y5MG7bNNmkYYzhMrWiwkGQ3sTjsGnGSN78YYsKoFMMiOLUkFDbfeFbJe1Kgd7X5ruHm7g';
+  'BQDQCYPJTAIgeLVES-Pr5Wao4bMmScc_lbqJ8QW-YEO7eJ6buGIHmm5cv0M3SRIhFvNiudk0_trcaPogby1KDgG-AYqAiAF_sx71m7l1tVL00D0dv5sFt5D9Ydyc1q5jgN6QKNdBzfJGcIqzYHLBZFBbyjsQ5OHAZPM6K06ZPIpSuwbg4V8Fz9MEuXyTIZN7EBwcu6hUbHRXWEGblmzNrXUocd63Vi81vkJ8aWivd_y4yrTfHyVo3pAkNf6DB4av_rQGJ4jVNGmnjHB7jOg3B2wuul3gkw1i5EBmsEz6PluU7xU4pajQ0vUfqSNkKAx9klqIJKbMfjc864g8NyOFfkrGwbh7Mrx6vuV6-alWb-i_Eylwfv4E0f_8hAWTW4Iv-_9WvvlK_a3O';
 
 const fetchTracks = async () => {
   const response = await fetch('https://api.spotify.com/v1/me/tracks', {
