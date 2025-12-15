@@ -1,1 +1,1 @@
-export type Key = number ;
+export type Key = number;
